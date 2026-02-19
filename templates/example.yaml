@@ -1,0 +1,55 @@
+output:
+  width: 1920
+  height: 1080
+  fps: 30
+  file: output.mp4
+  codec: libx264
+  crf: 23
+
+background:
+  # image: /path/to/background.jpg   # Optional; omit for solid black
+  blur: 8
+  darken: 0.4
+
+code:
+  file: /path/to/your/code.py        # Required: path to source code file
+  language: python                    # Pygments lexer name (python, javascript, rust, …)
+  theme: monokai                      # Pygments style (monokai, dracula, nord, solarized-dark, …)
+  # font: /path/to/font.ttf          # Optional; auto-detects JetBrains Mono or Ubuntu Mono
+  font_size: 22
+  position: center                    # center | top-left | top-right | bottom-left | bottom-right | top-center | bottom-center | [x, y]
+  chars_per_second: 25.0              # Typing speed
+  show_cursor: true
+
+  # Background box behind the code
+  box: true
+  box_color: "#1e1e2e"
+  box_padding: 30
+  box_radius: 14
+
+audio:
+  # file: /path/to/ambient.mp3       # Optional; omit for silent video
+  volume: 0.8
+  loop: true
+  fade_in: 1.5
+  fade_out: 2.5
+
+overlays:
+  # Text overlay example
+  - type: text
+    content: "ambienceminutes"
+    font_size: 36
+    color: "#ffffff"
+    position: bottom-right
+    opacity: 0.7
+
+  # SVG logo overlay example (uncomment and adjust path)
+  # - type: svg
+  #   file: /path/to/logo.svg
+  #   width: 200
+  #   position: top-left
+  #   opacity: 0.9
+
+timing:
+  intro_hold: 1.5    # Seconds before typing starts
+  outro_hold: 3.0    # Seconds of hold after typing finishes

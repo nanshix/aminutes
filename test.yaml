@@ -1,0 +1,36 @@
+output:
+  width: 1920
+  height: 1080
+  fps: 30
+  file: output.mp4
+  codec: libx264
+  crf: 23
+
+background:
+  blur: 4
+  darken: 0.5
+
+code:
+  file: /tmp/sample_code.py
+  language: python
+  theme: monokai
+  font_size: 22
+  position: center
+  chars_per_second: 40.0
+  show_cursor: true
+  box: true
+  box_color: "#1e1e2e"
+  box_padding: 30
+  box_radius: 14
+
+overlays:
+  - type: text
+    content: "ambienceminutes"
+    font_size: 36
+    color: "#ffffff"
+    position: bottom-right
+    opacity: 0.7
+
+timing:
+  intro_hold: 1.0
+  outro_hold: 2.0
